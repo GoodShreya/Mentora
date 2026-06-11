@@ -8,3 +8,11 @@ The system automatically extracts key concepts, important checkpoints, and essen
 To support active learning, Mentora includes an interactive revision module that asks questions based on the study material, evaluates user responses, and provides personalized feedback. This enables students to identify knowledge gaps and strengthen their understanding through continuous practice.
 
 By combining content summarization, concept visualization, exam preparation, and intelligent revision, Mentora aims to make learning more efficient, engaging, and accessible for students.
+
+## Features
+
+- Extract key concepts from PDFs
+- Generate mind maps and flowcharts
+- Create important exam-focused Q&A
+- Conduct interactive revision sessions
+- Provide feedback on student responses
